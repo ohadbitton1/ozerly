@@ -25,6 +25,45 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
+      - name: Generate dummy google-services.json
+        # The real google-services.json is intentionally not tracked in this
+        # public repo (it is gitignored). The Google Services Gradle plugin still
+        # requires a structurally valid file at processDebugGoogleServices time,
+        # so we synthesize a placeholder containing no real credentials. The
+        # package_name MUST match applicationId (app.ozerly) or the plugin fails.
+        run: |
+          cat > android/app/google-services.json <<'JSON'
+          {
+            "project_info": {
+              "project_number": "000000000000",
+              "project_id": "ozerly-ci-placeholder",
+              "storage_bucket": "ozerly-ci-placeholder.appspot.com"
+            },
+            "client": [
+              {
+                "client_info": {
+                  "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+                  "android_client_info": {
+                    "package_name": "app.ozerly"
+                  }
+                },
+                "oauth_client": [],
+                "api_key": [
+                  {
+                    "current_key": "AIzaSyDUMMY_CI_PLACEHOLDER_KEY_0000000000000"
+                  }
+                ],
+                "services": {
+                  "appinvite_service": {
+                    "other_platform_oauth_client": []
+                  }
+                }
+              }
+            ],
+            "configuration_version": "1"
+          }
+          JSON
+
       - name: Grant Gradle execute permission
         run: chmod +x android/gradlew
 

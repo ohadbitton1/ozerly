@@ -10,6 +10,12 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    # CI-only dummy. Satisfies the Settings.admin_token validator (which rejects
+    # empty / "changeme-admin-token"). Not a real credential and never used
+    # against a real environment — production supplies ADMIN_TOKEN via its own
+    # secret store, never from this file.
+    env:
+      ADMIN_TOKEN: "ci-dummy-admin-token-9f3b1c7a5e2d8046b0f2a1d4c6e8093b"
     services:
       postgres:
         image: postgres:16
