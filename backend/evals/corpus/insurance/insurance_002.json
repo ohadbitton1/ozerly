@@ -1,0 +1,28 @@
+{
+  "document_id": "insurance_002",
+  "category": "insurance",
+  "expected_classification": "Insurance",
+  "ocr_quality_tier": "high",
+  "expected_fields": [
+    {
+      "field_name": "coverage_limit",
+      "expected_value": "$100,000 per person / $300,000 per occurrence",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "premium_amount",
+      "expected_value": "$145.00/month",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "policy_number",
+      "expected_value": "AUTO-2024-002",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "renewal_date",
+      "expected_value": "2027-03-15",
+      "confidence_tier": "high"
+    }
+  ]
+}

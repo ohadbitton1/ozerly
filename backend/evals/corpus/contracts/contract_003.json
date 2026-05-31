@@ -1,0 +1,31 @@
+{
+  "document_id": "contract_003",
+  "category": "contracts",
+  "expected_classification": "Contracts",
+  "ocr_quality_tier": "high",
+  "expected_fields": [
+    {
+      "field_name": "parties",
+      "expected_value": [
+        "Brightwork Solutions Inc.",
+        "Metro Commercial Properties LLC"
+      ],
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "lease_end_date",
+      "expected_value": "2027-05-31",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "monthly_amount",
+      "expected_value": "$3,500.00",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "notice_period_days",
+      "expected_value": "90",
+      "confidence_tier": "high"
+    }
+  ]
+}

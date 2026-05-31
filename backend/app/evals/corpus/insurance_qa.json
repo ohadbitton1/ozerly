@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is my health insurance deductible?",
+    "ground_truth_answer": "The annual deductible is $1,500 per individual and $3,000 per family.",
+    "contexts": ["The annual deductible is $1,500 per covered individual ($3,000 family deductible)."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 2}],
+    "warning_state": "none",
+    "category": "insurance"
+  },
+  {
+    "question": "What is the out-of-pocket maximum?",
+    "ground_truth_answer": "The out-of-pocket maximum is $5,000 per individual per plan year.",
+    "contexts": ["Out-of-pocket maximum: $5,000 per individual per plan year. Once reached, the plan pays 100%."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 3}],
+    "warning_state": "none",
+    "category": "insurance"
+  },
+  {
+    "question": "Is dental care covered?",
+    "ground_truth_answer": "Dental care is not covered under this health insurance policy.",
+    "contexts": ["This policy does not include dental or vision coverage. Separate dental coverage is available."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 1}],
+    "warning_state": "none",
+    "category": "insurance"
+  },
+  {
+    "question": "How do I file a claim?",
+    "ground_truth_answer": "Claims must be submitted online at the member portal or by calling the claims hotline within 30 days of service.",
+    "contexts": ["Claims may be submitted via the online member portal or by calling 1-800-555-0190 within 30 days of receiving service."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 7}],
+    "warning_state": "none",
+    "category": "insurance"
+  },
+  {
+    "question": "What is my monthly premium?",
+    "ground_truth_answer": "The monthly premium is $412 for individual coverage.",
+    "contexts": ["Premium: $412.00 per month for individual coverage effective January 1."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 1}],
+    "warning_state": "none",
+    "category": "insurance"
+  },
+  {
+    "question": "When does my insurance policy renew?",
+    "ground_truth_answer": "The policy renews on January 1 of each year.",
+    "contexts": ["Policy effective dates: January 1 through December 31. Renewal is automatic unless cancelled."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 1}],
+    "warning_state": "none",
+    "category": "insurance"
+  }
+]

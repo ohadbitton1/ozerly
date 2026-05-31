@@ -1,0 +1,31 @@
+{
+  "document_id": "contract_005",
+  "category": "contracts",
+  "expected_classification": "Contracts",
+  "ocr_quality_tier": "high",
+  "expected_fields": [
+    {
+      "field_name": "parties",
+      "expected_value": [
+        "Casey Kim",
+        "Downtown Parking Group LLC"
+      ],
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "lease_end_date",
+      "expected_value": "2026-12-31",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "monthly_amount",
+      "expected_value": "$200.00",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "notice_period_days",
+      "expected_value": "15",
+      "confidence_tier": "high"
+    }
+  ]
+}

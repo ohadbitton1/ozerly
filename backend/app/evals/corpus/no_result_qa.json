@@ -1,0 +1,38 @@
+[
+  {
+    "question": "What is my car insurance deductible?",
+    "ground_truth_answer": "I don't have documents that answer this question.",
+    "contexts": [],
+    "expected_citations": [],
+    "warning_state": "none",
+    "category": "no_result",
+    "reason": "No car insurance document in test vault"
+  },
+  {
+    "question": "What is my mortgage balance?",
+    "ground_truth_answer": "I don't have documents that answer this question.",
+    "contexts": [],
+    "expected_citations": [],
+    "warning_state": "none",
+    "category": "no_result",
+    "reason": "No mortgage document in test vault"
+  },
+  {
+    "question": "When does my passport expire?",
+    "ground_truth_answer": "I don't have documents that answer this question.",
+    "contexts": [],
+    "expected_citations": [],
+    "warning_state": "none",
+    "category": "no_result",
+    "reason": "No government documents in test vault"
+  },
+  {
+    "question": "What are the terms of my employment contract?",
+    "ground_truth_answer": "I don't have documents that answer this question.",
+    "contexts": [],
+    "expected_citations": [],
+    "warning_state": "none",
+    "category": "no_result",
+    "reason": "No employment contract in test vault"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "document_id": "warranty_003",
+  "category": "warranties",
+  "expected_classification": "Warranties",
+  "ocr_quality_tier": "high",
+  "expected_fields": [
+    {
+      "field_name": "product_name",
+      "expected_value": "ProBook X15 Laptop",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "warranty_expiry_date",
+      "expected_value": "2026-11-10",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "serial_number",
+      "expected_value": "LP-2024-003C",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "warranty_duration_years",
+      "expected_value": "2",
+      "confidence_tier": "high"
+    }
+  ]
+}

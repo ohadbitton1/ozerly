@@ -1,0 +1,11 @@
+{
+  "_comment": "Phase 1 launch-gate thresholds. Claude-recommended defaults. Review before Phase 2.",
+  "deletion_completeness": 1.0,
+  "cross_user_isolation": 1.0,
+  "auth_security": 1.0,
+  "classification_accuracy": 0.90,
+  "extraction_field_accuracy": 0.75,
+  "no_result_accuracy": 0.90,
+  "warning_correctness": 0.85,
+  "ocr_quality_tier_accuracy": 0.80
+}

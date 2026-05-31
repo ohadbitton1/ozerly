@@ -1,0 +1,102 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+# Service-account credentials (defense-in-depth; never commit)
+firebase-adminsdk.json
+*-adminsdk*.json
+service-account*.json
+gcp-credentials*.json
+*.serviceaccount.json
+
+# Logs and transient files
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# Python / FastAPI backend
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+dist/
+build/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Node / Next.js web portal
+node_modules/
+.next/
+out/
+.turbo/
+.vercel/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.apk
+*.ap_
+*.aab
+*.keystore
+*.jks
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Test and tool caches
+.tox/
+.nox/
+.hypothesis/
+.playwright/
+playwright-report/
+test-results/
+
+# Firebase config — contains an API key; provide your own (see AGENTS.md), never commit
+google-services.json
+
+# AI tooling / planning scaffolding — not part of the published product
+.claude/
+.agents/
+.planning/
+.specify/
+_bmad/
+_bmad-output/
+CLAUDE.md
+pre-commit-plan.txt

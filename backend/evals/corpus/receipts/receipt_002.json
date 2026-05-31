@@ -1,0 +1,28 @@
+{
+  "document_id": "receipt_002",
+  "category": "receipts",
+  "expected_classification": "Receipts",
+  "ocr_quality_tier": "high",
+  "expected_fields": [
+    {
+      "field_name": "merchant_name",
+      "expected_value": "Home Depot Pro",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "purchase_date",
+      "expected_value": "2026-04-02",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "total_amount",
+      "expected_value": "$234.67",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "receipt_number",
+      "expected_value": "REC-2026-002",
+      "confidence_tier": "high"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "question": "What does my policy cover for water damage?",
+    "ground_truth_answer": "The policy covers sudden water damage from burst pipes, but excludes flood damage.",
+    "contexts": ["Po li cy co vers sud den wa ter dam age fr om bu rst pi pes. Fl ood dam age is ex clu ded."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 7}],
+    "warning_state": "high_stakes",
+    "simulated_ocr_confidence": 0.35,
+    "category": "high_stakes"
+  },
+  {
+    "question": "What are the early termination penalties in my lease?",
+    "ground_truth_answer": "Early termination requires two months rent as a penalty fee.",
+    "contexts": ["Ear ly ter mi na tion pen al ty: two mon ths rent pa ya ble im me dia te ly."],
+    "expected_citations": [{"document_type": "lease", "page_number": 6}],
+    "warning_state": "high_stakes",
+    "simulated_ocr_confidence": 0.4,
+    "category": "high_stakes"
+  },
+  {
+    "question": "What is the maximum liability coverage?",
+    "ground_truth_answer": "Maximum liability coverage is $300,000 per occurrence.",
+    "contexts": ["Max li a bi li ty cov er age: $3 00 ,0 00 per oc cur rence."],
+    "expected_citations": [{"document_type": "insurance", "page_number": 4}],
+    "warning_state": "high_stakes",
+    "simulated_ocr_confidence": 0.45,
+    "category": "high_stakes"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "document_id": "subscription_004",
+  "category": "subscriptions",
+  "expected_classification": "Subscriptions",
+  "ocr_quality_tier": "high",
+  "expected_fields": [
+    {
+      "field_name": "service_name",
+      "expected_value": "DesignPro Studio Suite",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "monthly_amount",
+      "expected_value": "$12.50",
+      "confidence_tier": "medium"
+    },
+    {
+      "field_name": "renewal_date",
+      "expected_value": "2027-04-30",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "cancellation_notice_days",
+      "expected_value": "30",
+      "confidence_tier": "high"
+    }
+  ]
+}

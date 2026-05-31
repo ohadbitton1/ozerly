@@ -1,0 +1,23 @@
+{
+  "document_id": "bill_004",
+  "category": "bills",
+  "expected_classification": "Bills",
+  "ocr_quality_tier": "high",
+  "expected_fields": [
+    {
+      "field_name": "amount_due",
+      "expected_value": "$67.45",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "due_date",
+      "expected_value": "2026-06-18",
+      "confidence_tier": "high"
+    },
+    {
+      "field_name": "account_number",
+      "expected_value": "GAS-2024-004",
+      "confidence_tier": "high"
+    }
+  ]
+}

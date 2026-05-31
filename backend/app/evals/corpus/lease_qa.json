@@ -1,0 +1,66 @@
+[
+  {
+    "question": "What is the monthly rent amount?",
+    "ground_truth_answer": "The monthly rent is $2,400 per the lease agreement.",
+    "contexts": ["The Tenant agrees to pay $2,400 per month as rent, due on the 1st of each month."],
+    "expected_citations": [{"document_type": "lease", "page_number": 3}],
+    "warning_state": "none",
+    "category": "lease"
+  },
+  {
+    "question": "What is the notice period required to terminate the lease?",
+    "ground_truth_answer": "A 60-day written notice is required to terminate the lease.",
+    "contexts": ["Either party may terminate this lease by providing 60 days written notice prior to the lease end date."],
+    "expected_citations": [{"document_type": "lease", "page_number": 5}],
+    "warning_state": "none",
+    "category": "lease"
+  },
+  {
+    "question": "What happens if I terminate the lease early?",
+    "ground_truth_answer": "Early termination requires payment of two months' rent as a penalty.",
+    "contexts": ["If Tenant terminates the lease before the end date, Tenant shall pay a termination fee equal to two months' rent."],
+    "expected_citations": [{"document_type": "lease", "page_number": 6}],
+    "warning_state": "none",
+    "category": "lease"
+  },
+  {
+    "question": "Are pets allowed?",
+    "ground_truth_answer": "Pets are allowed with prior written approval and a $300 refundable pet deposit.",
+    "contexts": ["Pets are permitted with prior written consent of Landlord and a refundable pet deposit of $300."],
+    "expected_citations": [{"document_type": "lease", "page_number": 4}],
+    "warning_state": "none",
+    "category": "lease"
+  },
+  {
+    "question": "Who is responsible for lawn maintenance?",
+    "ground_truth_answer": "The Tenant is responsible for lawn maintenance and snow removal.",
+    "contexts": ["Tenant shall be responsible for maintaining the lawn and removing snow from walkways."],
+    "expected_citations": [{"document_type": "lease", "page_number": 8}],
+    "warning_state": "none",
+    "category": "lease"
+  },
+  {
+    "question": "Are utilities included in the rent?",
+    "ground_truth_answer": "Water and trash are included in the rent. Electricity and gas are the Tenant's responsibility.",
+    "contexts": ["Landlord shall provide water and trash removal. Tenant is responsible for electricity and natural gas utilities."],
+    "expected_citations": [{"document_type": "lease", "page_number": 3}],
+    "warning_state": "none",
+    "category": "lease"
+  },
+  {
+    "question": "When does the lease renew?",
+    "ground_truth_answer": "The lease automatically renews for one year unless notice is given 60 days before the end date.",
+    "contexts": ["This lease shall automatically renew for a period of one year unless either party provides 60 days written notice of non-renewal."],
+    "expected_citations": [{"document_type": "lease", "page_number": 2}],
+    "warning_state": "none",
+    "category": "lease"
+  },
+  {
+    "question": "What is the late fee for rent payment?",
+    "ground_truth_answer": "A late fee of $75 applies if rent is not paid by the 5th of the month.",
+    "contexts": ["Rent not received by the 5th of the month shall incur a late fee of $75."],
+    "expected_citations": [{"document_type": "lease", "page_number": 3}],
+    "warning_state": "none",
+    "category": "lease"
+  }
+]
